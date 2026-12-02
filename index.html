@@ -123,7 +123,7 @@
             <a href="#" class="account">
                 Skapa konto
             </a>
-            
+
            </div>
 
         </div>
@@ -133,76 +133,145 @@
 
     <!-- Main content -->
     <main>
-        Upptäck. Upplev. Minns.
+        <section class="main-container" id="home">
+            <div class="huvud">
+                <p class="title">Upptäck. Upplev. Minns.</p>
 
-        Hitta lokala evenemang du kommer älska
+                <h1>Hitta lokala evenemang du kommer älska</h1>
 
-        Från konserter och marknader till workshops och familjeaktiviteter. Upptäck vad som händer nära dig.
+                <p class="description">Från konserter och marknader till workshops och familjeaktiviteter. Upptäck vad som händer nära dig.</p>
 
-        Utforska evenemang
-        Se helgens tips
+                <div class="buttons">
+                    <a href="#" class="firstbtn">Utforska evenemang</a>
+                    <a href="#" class="secondbtn">Se helgens tips</a>
+                </div>
 
-        Hitta rätt evenemang
+                <div class="images">
+                    <img src="" alt="">
 
-        Sökord
-        Kategori
-        Alla kategorier
-        Konsert
-        Marknad
-        Workshop
-        Familj
-        Sport / Hälsa
-        Datum
-        Sök evenemang
+                    <img src="" alt="">
 
-        Populära evenemang
-        Se alla evenemang
+                    <img src="" alt="">
+                </div>
 
-        Indie Night med Nova Sun
-        Konsert
-        24 maj
-        Pustervik, Göteborg
+             </div>
+            </section>
 
-        Vårmarknad i Slottsskogen
-        Marknad
-        25 maj
-        Slottsskogen, Göteborg
+            <section class="search-container">
+                <h2>Hitta rätt evenemang</h2>
+                <form class="search-form" id="search-form">
+                    <div class="form-group">
+                        <label for="search">Sökord</label>
+                        <input type="text" id="search" name="search" placeholder="Sök efter evenemang...">
 
-        Keramikkurs för nybörjare
-        Workshop
-        27 maj
-        Studio Lera, Göteborg
+                    <label for="category">Kategori</label>
+                    <select id="category" name="category">
+                        <option value="">Alla kategorier</option>
+                        <option value="konsert">Konsert</option>
+                        <option value="marknad">Marknad</option>
+                        <option value="workshop">Workshop</option>
+                        <option value="familj">Familj</option>
+                        <option value="sport">Sport / Hälsa</option>
+                    </select>
 
-        Barnteater: Den lilla sjöjungfrun
-        Familj
-        31 maj
-        Folkteatern, Göteborg
+                    <label for="date">Datum</label>
+                    <input type="date" id="date" name="date">
 
-        Morgonlöpning & frukost
-        Sport
-        1 juni
-        Slottsskogen, Göteborg
+                </div>
 
+                  <button type="submit" class="search-button">Sök evenemang</button>
 
-        Jazzkväll på Vasateatern
-        Konsert
-        3 juni
-        Vasateatern, Göteborg
+                </form>
+            </section>
 
+            <section class="event" id="events">
 
-        Gratis & prisvärt
-        Hitta massor av evenemang som är gratis eller snälla mot plånboken.
+                <h2>Populära evenemang</h2>
 
+                <article class="events">
+                    <img src="" alt="">
+                    <div class="event-info">
+                        <p>Konsert</p>
+                        <h3>Indie Night med Nova Sun</h3>
+                        <p>24 maj</p>
+                        <p>Pustervik, Göteborg</p>
+                    </div>
+                </article>
 
-        För alla åldrar
-        Aktiviteter för både stora och små - hitta något som passar hela familjen.
+                <article class="events">
+                    <img src="" alt="">
+                    <div class="event-info">
+                        <p>Marknad</p>
+                        <h3>Vårmarknad i Slottsskogen</h3>
+                        <p>24 maj</p>
+                        <p>Slottsskogen, Göteborg</p>
+                    </div>
+                </article>
 
-        Nära dig
-        Upptäck evenemang i ditt område och stöd lokala arrangörer.
+                <article class="events">
+                    <img src="" alt="">
+                    <div class="event-info">
+                        <p>Workshop</p>
+                        <h3>Keramikkurs för nybörjare</h3>
+                        <p>27 maj</p>
+                        <p>Studio Lera, Göteborg</p>
+                    </div>
+                </article>
+
+                <article class="events">
+                    <img src="" alt="">
+                    <div class="event-info">
+                        <p>Teater</p>
+                        <h3>Barnteater: Den lilla sjöjungfrun</h3>
+                        <p>31 maj</p>
+                        <p>Folkteatern, Göteborg</p>
+                    </div>
+                </article>
+
+                <article class="events">
+                    <img src="" alt="">
+                    <div class="event-info">
+                        <p>Sport</p>
+                        <h3>Morgonlöpning & frukost</h3>
+                        <p>1 juni</p>
+                        <p>Slottsskogen, Göteborg</p>
+                    </div>
+                </article>
+
+                <article class="events">
+                    <img src="" alt="">
+                    <div class="event-info">
+                        <p>Konsert</p>
+                        <h3>Jazzkväll på Vasateatern</h3>
+                        <p>3 juni</p>
+                        <p> Vasateatern, Göteborg</p>
+                    </div>
+                </article>
+
+            </section>
+
+            <section class="benefits">
+                <article class="benefits-card">
+                    <h3>Gratis & prisvärt</h3>
+                    <p>Hitta massor av evenemang som är gratis eller snälla mot plånboken.</p>
+                </article>
+
+                 <article class="benefits-card">
+                    <h3>För alla åldrar</h3>
+                    <p>Aktiviteter för både stora och små - hitta något som passar hela familjen.</p>
+                </article>
+
+                 <article class="benefits-card">
+                    <h3>Nära dig</h3>
+                    <p>Upptäck evenemang i ditt område och stöd lokala arrangörer.</p>
+                </article>
+            </section>
+        
     </main>
 
     <!-- Footer -->
-    <footer>
+    <footer class="footer">
+
         Evently
         Evently samlar lokala evenemang så att du enkelt kan upptäcka, planera och dela upplevelser som berikar din
         vardag.
